@@ -19,17 +19,18 @@ export type Database = {
           action: string
           actor_id: string | null
           created_at: string
-          details: Json
+          details: NonNullable<Json>
           entity_id: string | null
           entity_type: string
           id: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           action: string
           actor_id?: string | null
           created_at?: string
-          details?: Json
+          details?: NonNullable<Json>
           entity_id?: string | null
           entity_type: string
           id?: string
@@ -39,7 +40,7 @@ export type Database = {
           action?: string
           actor_id?: string | null
           created_at?: string
-          details?: Json
+          details?: NonNullable<Json>
           entity_id?: string | null
           entity_type?: string
           id?: string
@@ -57,6 +58,7 @@ export type Database = {
           updated_at: string
           whatsapp_number: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           currency?: string
@@ -90,6 +92,7 @@ export type Database = {
           updated_at: string
           whatsapp: string
         }
+        ComputedFields: never
         Insert: {
           country: string
           created_at?: string
@@ -121,6 +124,7 @@ export type Database = {
           last_value: number
           year: number
         }
+        ComputedFields: never
         Insert: {
           last_value?: number
           year: number
@@ -159,8 +163,9 @@ export type Database = {
           total_amount: number | null
           updated_at: string
           vehicle_id: string
-          vehicle_snapshot: Json
+          vehicle_snapshot: NonNullable<Json>
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           customer_id: string
@@ -188,7 +193,7 @@ export type Database = {
           total_amount?: number | null
           updated_at?: string
           vehicle_id: string
-          vehicle_snapshot: Json
+          vehicle_snapshot: NonNullable<Json>
         }
         Update: {
           created_at?: string
@@ -217,7 +222,7 @@ export type Database = {
           total_amount?: number | null
           updated_at?: string
           vehicle_id?: string
-          vehicle_snapshot?: Json
+          vehicle_snapshot?: NonNullable<Json>
         }
         Relationships: [
           {
@@ -244,6 +249,7 @@ export type Database = {
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -271,6 +277,7 @@ export type Database = {
           updated_at: string
           vehicle_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           created_by?: string
@@ -322,6 +329,7 @@ export type Database = {
           updated_at: string
           year: number
         }
+        ComputedFields: never
         Insert: {
           brand: string
           category: string
@@ -373,6 +381,7 @@ export type Database = {
           deposit_value: number | null
           whatsapp_number: string | null
         }
+        ComputedFields: never
         Insert: {
           currency?: string | null
           deposit_type?: string | null
@@ -396,7 +405,10 @@ export type Database = {
         }
         Returns: boolean
       }
-      next_reservation_number: { Args: never; Returns: string }
+      next_reservation_number: {
+        Args: Record<PropertyKey, never>
+        Returns: string
+      }
       public_occupied_periods: {
         Args: { _end: string; _start: string }
         Returns: {
