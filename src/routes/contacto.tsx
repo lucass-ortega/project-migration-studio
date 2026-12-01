@@ -18,10 +18,10 @@ export const Route = createFileRoute("/contacto")({
         content: "Estamos en General Roca. Escribinos para consultar disponibilidad y coordinar tu próximo viaje.",
       },
       { property: "og:type", content: "website" },
-      { property: "og:url", content: "https://del-valle-road-rentals.lovable.app/contacto" },
+      { property: "og:url", content: "https://delvallerentacar.net/contacto" },
       { name: "twitter:card", content: "summary_large_image" },
     ],
-    links: [{ rel: "canonical", href: "https://del-valle-road-rentals.lovable.app/contacto" }],
+    links: [{ rel: "canonical", href: "https://delvallerentacar.net/contacto" }],
   }),
   component: ContactPage,
 });

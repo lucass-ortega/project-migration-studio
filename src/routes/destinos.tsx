@@ -21,10 +21,10 @@ export const Route = createFileRoute("/destinos")({
         content: "Inspiración para tu próximo recorrido por General Roca, Neuquén, Bariloche y la Patagonia.",
       },
       { property: "og:type", content: "website" },
-      { property: "og:url", content: "https://del-valle-road-rentals.lovable.app/destinos" },
+      { property: "og:url", content: "https://delvallerentacar.net/destinos" },
       { name: "twitter:card", content: "summary_large_image" },
     ],
-    links: [{ rel: "canonical", href: "https://del-valle-road-rentals.lovable.app/destinos" }],
+    links: [{ rel: "canonical", href: "https://delvallerentacar.net/destinos" }],
   }),
   component: DestinationsPage,
 });

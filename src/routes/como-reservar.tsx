@@ -18,10 +18,10 @@ export const Route = createFileRoute("/como-reservar")({
         content: "Conocé los pasos para consultar, confirmar y retirar tu vehículo en General Roca.",
       },
       { property: "og:type", content: "website" },
-      { property: "og:url", content: "https://del-valle-road-rentals.lovable.app/como-reservar" },
+      { property: "og:url", content: "https://delvallerentacar.net/como-reservar" },
       { name: "twitter:card", content: "summary_large_image" },
     ],
-    links: [{ rel: "canonical", href: "https://del-valle-road-rentals.lovable.app/como-reservar" }],
+    links: [{ rel: "canonical", href: "https://delvallerentacar.net/como-reservar" }],
   }),
   component: HowToBookPage,
 });

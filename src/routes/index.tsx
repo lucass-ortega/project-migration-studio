@@ -15,10 +15,10 @@ export const Route = createFileRoute("/")({
       { property: "og:title", content: "Del Valle Rent a Car" },
       { property: "og:description", content: "Alquiler de autos en General Roca, Alto Valle y Patagonia." },
       { property: "og:type", content: "website" },
-      { property: "og:url", content: "https://del-valle-road-rentals.lovable.app/" },
+      { property: "og:url", content: "https://delvallerentacar.net/" },
       { name: "twitter:card", content: "summary_large_image" },
     ],
-    links: [{ rel: "canonical", href: "https://del-valle-road-rentals.lovable.app/" }],
+    links: [{ rel: "canonical", href: "https://delvallerentacar.net/" }],
   }),
   component: Index,
 });
