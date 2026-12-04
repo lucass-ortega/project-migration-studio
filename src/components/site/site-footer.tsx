@@ -4,6 +4,14 @@ import { Facebook, Instagram, Mail, MapPin, MessageCircle, Phone } from "lucide-
 import { Logo } from "./logo";
 import { NAV_ITEMS } from "./site-navigation";
 
+function LuminaSpark({ className = "" }: { className?: string }) {
+  return (
+    <svg viewBox="0 0 24 24" className={className} aria-hidden="true">
+      <path d="M12 0c.9 7.1 5 11.1 12 12-7 .9-11.1 5-12 12-.9-7-5-11.1-12-12C7 11.1 11.1 7.1 12 0Z" />
+    </svg>
+  );
+}
+
 export function SiteFooter() {
   return (
     <footer className="bg-navy text-primary-foreground">
@@ -59,6 +67,20 @@ export function SiteFooter() {
             <Instagram aria-hidden="true" />
           </a>
           <Facebook aria-hidden="true" />
+        </div>
+      </div>
+      <div className="border-t border-primary-foreground/15">
+        <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-x-6 gap-y-3 px-6 py-5 text-xs">
+          <div className="flex flex-wrap items-center gap-x-3 gap-y-2 text-primary-foreground/70">
+            <span>©{new Date().getFullYear()} Del Valle Rent a Car. Todos los derechos reservados.</span>
+          </div>
+          <div className="flex items-center gap-2">
+            <span className="text-primary-foreground/60">Web por</span>
+            <LuminaSpark className="h-4 w-4 fill-primary-foreground" />
+            <span className="font-display text-sm font-bold tracking-tight text-primary-foreground">
+              Lumina Design
+            </span>
+          </div>
         </div>
       </div>
     </footer>
