@@ -73,6 +73,15 @@ export function SiteFooter() {
         <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-x-6 gap-y-3 px-6 py-5 text-xs">
           <div className="flex flex-wrap items-center gap-x-3 gap-y-2 text-primary-foreground/70">
             <span>©{new Date().getFullYear()} Del Valle Rent a Car. Todos los derechos reservados.</span>
+            <nav aria-label="Enlaces legales" className="flex flex-wrap items-center gap-x-3">
+              <Link to="/cookies" className="underline hover:text-accent">
+                Cookies
+              </Link>
+              <span aria-hidden="true">·</span>
+              <Link to="/privacidad" className="underline hover:text-accent">
+                Políticas de privacidad
+              </Link>
+            </nav>
           </div>
           <div className="flex items-center gap-2">
             <span className="text-primary-foreground/60">Web por</span>
