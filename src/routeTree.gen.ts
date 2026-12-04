@@ -14,8 +14,10 @@ import { Route as AuthenticatedRouteRouteImport } from './routes/_authenticated/
 import { Route as AuthRouteImport } from './routes/auth'
 import { Route as ComoReservarRouteImport } from './routes/como-reservar'
 import { Route as ContactoRouteImport } from './routes/contacto'
+import { Route as CookiesRouteImport } from './routes/cookies'
 import { Route as DestinosRouteImport } from './routes/destinos'
 import { Route as LoginRouteImport } from './routes/login'
+import { Route as PrivacidadRouteImport } from './routes/privacidad'
 import { Route as ReservarRouteImport } from './routes/reservar'
 import { Route as ResetPasswordRouteImport } from './routes/reset-password'
 import { Route as VehiculosRouteImport } from './routes/vehiculos'
@@ -50,6 +52,11 @@ const ContactoRoute = ContactoRouteImport.update({
   path: '/contacto',
   getParentRoute: () => rootRouteImport,
 } as any)
+const CookiesRoute = CookiesRouteImport.update({
+  id: '/cookies',
+  path: '/cookies',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const DestinosRoute = DestinosRouteImport.update({
   id: '/destinos',
   path: '/destinos',
@@ -58,6 +65,11 @@ const DestinosRoute = DestinosRouteImport.update({
 const LoginRoute = LoginRouteImport.update({
   id: '/login',
   path: '/login',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PrivacidadRoute = PrivacidadRouteImport.update({
+  id: '/privacidad',
+  path: '/privacidad',
   getParentRoute: () => rootRouteImport,
 } as any)
 const ReservarRoute = ReservarRouteImport.update({
@@ -115,8 +127,10 @@ export interface FileRoutesByFullPath {
   '/auth': typeof AuthRoute
   '/como-reservar': typeof ComoReservarRoute
   '/contacto': typeof ContactoRoute
+  '/cookies': typeof CookiesRoute
   '/destinos': typeof DestinosRoute
   '/login': typeof LoginRoute
+  '/privacidad': typeof PrivacidadRoute
   '/reservar': typeof ReservarRoute
   '/reset-password': typeof ResetPasswordRoute
   '/vehiculos': typeof VehiculosRoute
@@ -132,8 +146,10 @@ export interface FileRoutesByTo {
   '/auth': typeof AuthRoute
   '/como-reservar': typeof ComoReservarRoute
   '/contacto': typeof ContactoRoute
+  '/cookies': typeof CookiesRoute
   '/destinos': typeof DestinosRoute
   '/login': typeof LoginRoute
+  '/privacidad': typeof PrivacidadRoute
   '/reservar': typeof ReservarRoute
   '/reset-password': typeof ResetPasswordRoute
   '/vehiculos': typeof VehiculosRoute
@@ -150,8 +166,10 @@ export interface FileRoutesById {
   '/auth': typeof AuthRoute
   '/como-reservar': typeof ComoReservarRoute
   '/contacto': typeof ContactoRoute
+  '/cookies': typeof CookiesRoute
   '/destinos': typeof DestinosRoute
   '/login': typeof LoginRoute
+  '/privacidad': typeof PrivacidadRoute
   '/reservar': typeof ReservarRoute
   '/reset-password': typeof ResetPasswordRoute
   '/vehiculos': typeof VehiculosRoute
@@ -169,8 +187,10 @@ export interface FileRouteTypes {
     | '/auth'
     | '/como-reservar'
     | '/contacto'
+    | '/cookies'
     | '/destinos'
     | '/login'
+    | '/privacidad'
     | '/reservar'
     | '/reset-password'
     | '/vehiculos'
@@ -186,8 +206,10 @@ export interface FileRouteTypes {
     | '/auth'
     | '/como-reservar'
     | '/contacto'
+    | '/cookies'
     | '/destinos'
     | '/login'
+    | '/privacidad'
     | '/reservar'
     | '/reset-password'
     | '/vehiculos'
@@ -203,8 +225,10 @@ export interface FileRouteTypes {
     | '/auth'
     | '/como-reservar'
     | '/contacto'
+    | '/cookies'
     | '/destinos'
     | '/login'
+    | '/privacidad'
     | '/reservar'
     | '/reset-password'
     | '/vehiculos'
@@ -222,8 +246,10 @@ export interface RootRouteChildren {
   AuthRoute: typeof AuthRoute
   ComoReservarRoute: typeof ComoReservarRoute
   ContactoRoute: typeof ContactoRoute
+  CookiesRoute: typeof CookiesRoute
   DestinosRoute: typeof DestinosRoute
   LoginRoute: typeof LoginRoute
+  PrivacidadRoute: typeof PrivacidadRoute
   ReservarRoute: typeof ReservarRoute
   ResetPasswordRoute: typeof ResetPasswordRoute
   VehiculosRoute: typeof VehiculosRoute
@@ -266,6 +292,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ContactoRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/cookies': {
+      id: '/cookies'
+      path: '/cookies'
+      fullPath: '/cookies'
+      preLoaderRoute: typeof CookiesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/destinos': {
       id: '/destinos'
       path: '/destinos'
@@ -278,6 +311,13 @@ declare module '@tanstack/react-router' {
       path: '/login'
       fullPath: '/login'
       preLoaderRoute: typeof LoginRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/privacidad': {
+      id: '/privacidad'
+      path: '/privacidad'
+      fullPath: '/privacidad'
+      preLoaderRoute: typeof PrivacidadRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/reservar': {
@@ -382,8 +422,10 @@ const rootRouteChildren: RootRouteChildren = {
   AuthRoute: AuthRoute,
   ComoReservarRoute: ComoReservarRoute,
   ContactoRoute: ContactoRoute,
+  CookiesRoute: CookiesRoute,
   DestinosRoute: DestinosRoute,
   LoginRoute: LoginRoute,
+  PrivacidadRoute: PrivacidadRoute,
   ReservarRoute: ReservarRoute,
   ResetPasswordRoute: ResetPasswordRoute,
   VehiculosRoute: VehiculosRoute,
